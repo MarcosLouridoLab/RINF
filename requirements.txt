@@ -1,0 +1,10 @@
+# Análisis, medidas y figuras (Python 3.12)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+opencv-python>=4.10
+pillow>=11
+matplotlib>=3.9
+openpyxl>=3.1
+OpenEXR>=3.3

@@ -1,0 +1,9 @@
+# Entorno aislado de la condición generativa (captura_virtual/gen), versiones usadas en el estudio
+torch==2.11.0        # build cu128
+diffusers==0.41.0
+transformers==5.19.0
+accelerate==1.15.0
+safetensors==0.8.0
+numpy==2.5.2
+pillow==12.3.0
+OpenEXR==3.5.2
