@@ -1,0 +1,15 @@
+condicion,iluminacion,n_contraste,pct_IP_mayor_1_25,pct_IP_negativo,n_detalle,pct_detalle_energia_inventada
+ATD,direccional,353,3.7,11.0,98,4.1
+ATD,sol,353,3.7,6.2,98,0.0
+GENREC1536,difusa,353,1.1,8.2,98,0.0
+GENREC1536,direccional,353,0.3,14.7,98,2.0
+GENREC1536,sol,353,1.7,14.4,98,0.0
+RAW,difusa,353,2.3,2.5,98,1.0
+RAW,direccional,353,3.7,7.9,98,1.0
+RAW,sol,353,2.3,5.1,98,0.0
+SOMB,difusa,353,15.3,1.4,98,0.0
+SOMB,direccional,353,11.6,4.5,98,3.1
+SOMB,sol,353,7.4,1.4,98,1.0
+SS,difusa,353,1.1,18.4,98,1.0
+SS,direccional,353,0.0,17.0,98,0.0
+SS,sol,312,0.0,9.0,88,0.0

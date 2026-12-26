@@ -1,0 +1,11 @@
+id,piezas,unidad_declarada,unidad_usada,dim_x_m,dim_y_m,dim_z_m,escena,control
+A01_dave_jar,1,m,m,0.4609,0.4592,0.5253,objetos/A01_dave_jar/captura/escena_normalizada.blend,objetos\A01_dave_jar\captura\control_orientacion_frente.png objetos\A01_dave_jar\captura\control_orientacion_lado.png
+A02_commeraw_jug,1,m,m,0.255,0.2542,0.3837,objetos/A02_commeraw_jug/captura/escena_normalizada.blend,objetos\A02_commeraw_jug\captura\control_orientacion_frente.png objetos\A02_commeraw_jug\captura\control_orientacion_lado.png
+A03_fangyi,2,mm,mm,0.2331,0.2479,0.3538,objetos/A03_fangyi/captura/escena_normalizada.blend,objetos\A03_fangyi\captura\control_orientacion_frente.png objetos\A03_fangyi\captura\control_orientacion_lado.png
+A04_gong_ewer,2,m,m,0.325,0.143,0.3171,objetos/A04_gong_ewer/captura/escena_normalizada.blend,objetos\A04_gong_ewer\captura\control_orientacion_frente.png objetos\A04_gong_ewer\captura\control_orientacion_lado.png
+A05_xianglu,1,mm,mm,0.1009,0.1,0.1794,objetos/A05_xianglu/captura/escena_normalizada.blend,objetos\A05_xianglu\captura\control_orientacion_frente.png objetos\A05_xianglu\captura\control_orientacion_lado.png
+A06_cosmic_buddha,1,mm,mm,0.6357,0.3171,1.5147,objetos/A06_cosmic_buddha/captura/escena_normalizada.blend,objetos\A06_cosmic_buddha\captura\control_orientacion_frente.png objetos\A06_cosmic_buddha\captura\control_orientacion_lado.png
+A07_amitabha_paradise,1,mm,mm,3.4633,0.1368,1.7157,objetos/A07_amitabha_paradise/captura/escena_normalizada.blend,objetos\A07_amitabha_paradise\captura\control_orientacion_frente.png objetos\A07_amitabha_paradise\captura\control_orientacion_lado.png
+A08_letter_opener,1,mm,mm,0.1955,0.0191,0.0691,objetos/A08_letter_opener/captura/escena_normalizada.blend,objetos\A08_letter_opener\captura\control_orientacion_frente.png objetos\A08_letter_opener\captura\control_orientacion_lado.png
+A09_table_knocker,1,m,m,0.0389,0.0192,0.1719,objetos/A09_table_knocker/captura/escena_normalizada.blend,objetos\A09_table_knocker\captura\control_orientacion_frente.png objetos\A09_table_knocker\captura\control_orientacion_lado.png
+A10_loango_tusk,1,m,mm,0.2368,0.0591,0.7083,objetos/A10_loango_tusk/captura/escena_normalizada.blend,objetos\A10_loango_tusk\captura\control_orientacion_frente.png objetos\A10_loango_tusk\captura\control_orientacion_lado.png

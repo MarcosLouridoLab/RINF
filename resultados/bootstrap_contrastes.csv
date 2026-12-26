@@ -1,0 +1,26 @@
+contraste,estimacion,ic95_inf,ic95_sup,p_boot_2colas,B_validas
+contraste | ATD - RAW | dir+sol,0.035,-0.003,0.069,0.0745,4000
+contraste | ATD - RAW | direccional,0.085,0.043,0.124,0.0,4000
+contraste | ATD - RAW | sol,-0.016,-0.057,0.02,0.4475,4000
+contraste | ATD - SS | dir+sol,0.309,0.233,0.382,0.0,4000
+contraste | ATD - GENREC1536 | dir+sol,0.188,0.075,0.284,0.001,4000
+contraste | GENREC1536 - RAW | todas,-0.195,-0.293,-0.078,0.0005,4000
+contraste | GENREC1536 - RAW | dir+sol,-0.153,-0.236,-0.051,0.0025,4000
+contraste | SS - RAW | todas,-0.294,-0.357,-0.242,0.0,4000
+contraste | SS - RAW | dir+sol,-0.274,-0.321,-0.227,0.0,4000
+contraste | SOMB - RAW | todas,0.332,0.272,0.398,0.0,4000
+contraste | H2 RAW direccional - difusa,-0.278,-0.305,-0.25,0.0,4000
+contraste | H2 RAW sol - difusa,-0.158,-0.187,-0.127,0.0,4000
+detalle | ATD - RAW | dir+sol,-0.016,-0.032,-0.002,0.0195,4000
+detalle | ATD - RAW | direccional,-0.016,-0.034,-0.001,0.0385,4000
+detalle | ATD - RAW | sol,-0.016,-0.032,-0.002,0.0195,4000
+detalle | ATD - SS | dir+sol,0.349,0.238,0.476,0.0,4000
+detalle | ATD - GENREC1536 | dir+sol,0.369,0.245,0.496,0.0,4000
+detalle | GENREC1536 - RAW | todas,-0.401,-0.522,-0.282,0.0,4000
+detalle | GENREC1536 - RAW | dir+sol,-0.385,-0.502,-0.273,0.0,4000
+detalle | SS - RAW | todas,-0.331,-0.468,-0.223,0.0,4000
+detalle | SS - RAW | dir+sol,-0.364,-0.489,-0.256,0.0,4000
+detalle | SOMB - RAW | todas,0.29,0.154,0.443,0.0,4000
+detalle | H2 RAW direccional - difusa,-0.064,-0.115,-0.031,0.0,4000
+detalle | H2 RAW sol - difusa,-0.03,-0.058,-0.009,0.0,4000
+contraste | H1 RAW relieve - cromaticos,0.071,-0.041,0.182,0.2245,4000

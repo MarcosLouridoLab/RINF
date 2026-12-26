@@ -1,0 +1,36 @@
+objeto,textura,archivo_original,preset,origen_preset
+A01_dave_jar,textura_SS_difusa.png,textura_SS_DIfusa_BaseColor.png,Ceramic,sugerido en el protocolo
+A01_dave_jar,textura_SS_direccional.png,textura_SS_Direccional_BaseColor_BaseColor.png,Ceramic,sugerido en el protocolo
+A01_dave_jar,textura_SS_sol.png,textura_SS_Sol_BaseColor_BaseColor.png,Ceramic,sugerido en el protocolo
+A02_commeraw_jug,textura_SS_difusa.png,textura_SS_DIfusa_BaseColor_BaseColor.png,Ceramic,sugerido en el protocolo
+A02_commeraw_jug,textura_SS_direccional.png,textura_SS_Direccional_BaseColor_BaseColor.png,Ceramic,sugerido en el protocolo
+A02_commeraw_jug,textura_SS_sol.png,textura_SS_Sol_BaseColor_BaseColor.png,Ceramic,sugerido en el protocolo
+A03_fangyi,textura_SS_difusa_A03_fangyi_pieza01.png,Metal\textura_ss_diffuse01_BaseColor.png,Metal,nombre/carpeta del archivo
+A03_fangyi,textura_SS_difusa_A03_fangyi_pieza02.png,Metal\textura_ss_difusa02_BaseColor.png,Metal,nombre/carpeta del archivo
+A03_fangyi,textura_SS_direccional_A03_fangyi_pieza01.png,Metal\textura_ss_direccional01_BaseColor.png,Metal,nombre/carpeta del archivo
+A03_fangyi,textura_SS_direccional_A03_fangyi_pieza02.png,Metal\textura_ss_direccional02_BaseColor.png,Metal,nombre/carpeta del archivo
+A03_fangyi,textura_SS_sol_A03_fangyi_pieza01.png,Metal\textura_ss_Sol01_BaseColor.png,Metal,nombre/carpeta del archivo
+A03_fangyi,textura_SS_sol_A03_fangyi_pieza02.png,Metal\textura_ss_Sol02_BaseColor.png,Metal,nombre/carpeta del archivo
+A04_gong_ewer,textura_SS_difusa_A04_gong_ewer_pieza01.png,textura_SS_Diffusa01_BaseColor.png,Metal,sugerido en el protocolo
+A04_gong_ewer,textura_SS_difusa_A04_gong_ewer_pieza02.png,textura_SS_Diffusa02_BaseColor.png,Metal,sugerido en el protocolo
+A04_gong_ewer,textura_SS_direccional_A04_gong_ewer_pieza01.png,textura_SS_Direccional01_BaseColor.png,Metal,sugerido en el protocolo
+A04_gong_ewer,textura_SS_direccional_A04_gong_ewer_pieza02.png,textura_SS_Direccional02_BaseColor.png,Metal,sugerido en el protocolo
+A04_gong_ewer,textura_SS_sol_A04_gong_ewer_pieza01/02.png,(no exportado),-,"Sampler falló («no ha podido calcular el material»); en SS solo hay copias de las entradas _relleno, no resultados"
+A05_xianglu,textura_SS_difusa.png,textura_SS_difusaMetal_BaseColor.png,Metal,nombre/carpeta del archivo
+A05_xianglu,textura_SS_direccional.png,textura_SS_DireccionalMetal_BaseColor.png,Metal,nombre/carpeta del archivo
+A05_xianglu,textura_SS_sol.png,textura_SS_SolMetal_BaseColor.png,Metal,nombre/carpeta del archivo
+A06_cosmic_buddha,textura_SS_difusa.png,textura_SS_Diffuse_BaseColor.png,Stone,sugerido en el protocolo
+A06_cosmic_buddha,textura_SS_direccional.png,textura_SS_Direccional_BaseColor.png,Stone,sugerido en el protocolo
+A06_cosmic_buddha,textura_SS_sol.png,textura_SS_Sol_BaseColor.png,Stone,sugerido en el protocolo
+A07_amitabha_paradise,textura_SS_difusa.png,textura_SS_difuse_BaseColor.png,Stone,sugerido en el protocolo
+A07_amitabha_paradise,textura_SS_direccional.png,textura_SS_direccional_BaseColor.png,Stone,sugerido en el protocolo
+A07_amitabha_paradise,textura_SS_sol.png,textura_SS_Sol_BaseColor.png,Stone,sugerido en el protocolo
+A08_letter_opener,textura_SS_difusa.png,textura_SS_difuse_BaseColor.png,Metal,sugerido en el protocolo
+A08_letter_opener,textura_SS_direccional.png,textura_SS_direccional_BaseColor.png,Metal,sugerido en el protocolo
+A08_letter_opener,textura_SS_sol.png,textura_SS_Sol_BaseColor.png,Metal,sugerido en el protocolo
+A09_table_knocker,textura_SS_difusa.png,textura_SS_difuse_BaseColor.png,Wood,sugerido en el protocolo
+A09_table_knocker,textura_SS_direccional.png,textura_SS_direccional_BaseColor.png,Wood,sugerido en el protocolo
+A09_table_knocker,textura_SS_sol.png,textura_SS_Sol_BaseColor.png,Wood,sugerido en el protocolo
+A10_loango_tusk,textura_SS_difusa.png,textura_ss_difusa_Organic_BaseColor.png,Organic,nombre/carpeta del archivo
+A10_loango_tusk,textura_SS_direccional.png,textura_ss_direccional_Organic_BaseColor.png,Organic,nombre/carpeta del archivo
+A10_loango_tusk,textura_SS_sol.png,textura_ss_sol_Organic_BaseColor.png,Organic,nombre/carpeta del archivo

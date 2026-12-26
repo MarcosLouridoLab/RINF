@@ -1,0 +1,181 @@
+=== principal (relieve/trazo/mancha, IP recortado [-1,2]) ===
+N=4901 observaciones, 353 rasgos, 10 objetos
+Varianza objeto=0.0095; rasgo=0.0231; residual=0.0928
+                                             analisis                                          contraste  estimacion  ic95_inf  ic95_sup             p
+principal (relieve/trazo/mancha, IP recortado [-1,2])             H1 relieve - cromaticos | RAW | difusa       0.108     0.030     0.186  6.395370e-03
+principal (relieve/trazo/mancha, IP recortado [-1,2])        H1 relieve - cromaticos | RAW | direccional       0.058    -0.020     0.135  1.468905e-01
+principal (relieve/trazo/mancha, IP recortado [-1,2])                H1 relieve - cromaticos | RAW | sol       0.053    -0.025     0.131  1.800257e-01
+principal (relieve/trazo/mancha, IP recortado [-1,2])              H1 relieve - cromaticos | RAW | todas       0.073     0.020     0.126  7.296182e-03
+principal (relieve/trazo/mancha, IP recortado [-1,2])                      H2 direccional - difusa | RAW      -0.278    -0.324    -0.232  2.250875e-32
+principal (relieve/trazo/mancha, IP recortado [-1,2])                              H2 sol - difusa | RAW      -0.158    -0.204    -0.112  1.419663e-11
+principal (relieve/trazo/mancha, IP recortado [-1,2])                             ENM SOMB - RAW | todas       0.332     0.306     0.359 4.633518e-133
+principal (relieve/trazo/mancha, IP recortado [-1,2])                   ENM SOMB - RAW | relieve (todas)       0.369     0.322     0.415  1.901927e-54
+principal (relieve/trazo/mancha, IP recortado [-1,2])                     ENM SOMB - RAW | trazo (todas)       0.355     0.315     0.395  2.825156e-69
+principal (relieve/trazo/mancha, IP recortado [-1,2])                    ENM SOMB - RAW | mancha (todas)       0.274     0.222     0.325  9.758367e-26
+principal (relieve/trazo/mancha, IP recortado [-1,2])                            ENM SOMB - RAW | difusa       0.492     0.446     0.538  6.885920e-98
+principal (relieve/trazo/mancha, IP recortado [-1,2])                       ENM SOMB - RAW | direccional       0.198     0.152     0.244  3.162432e-17
+principal (relieve/trazo/mancha, IP recortado [-1,2])                               ENM SOMB - RAW | sol       0.307     0.261     0.353  4.346607e-39
+principal (relieve/trazo/mancha, IP recortado [-1,2])                      H4 GEN_REC_1536 - RAW | todas      -0.195    -0.221    -0.168  5.800874e-47
+principal (relieve/trazo/mancha, IP recortado [-1,2])            H4 GEN_REC_1536 - RAW | relieve (todas)      -0.226    -0.272    -0.179  1.696807e-21
+principal (relieve/trazo/mancha, IP recortado [-1,2])              H4 GEN_REC_1536 - RAW | trazo (todas)      -0.178    -0.218    -0.138  1.121789e-18
+principal (relieve/trazo/mancha, IP recortado [-1,2])             H4 GEN_REC_1536 - RAW | mancha (todas)      -0.181    -0.232    -0.130  4.226346e-12
+principal (relieve/trazo/mancha, IP recortado [-1,2])                     H4 GEN_REC_1536 - RAW | difusa      -0.279    -0.325    -0.233  1.120847e-32
+principal (relieve/trazo/mancha, IP recortado [-1,2])                H4 GEN_REC_1536 - RAW | direccional      -0.145    -0.191    -0.099  6.630068e-10
+principal (relieve/trazo/mancha, IP recortado [-1,2])                        H4 GEN_REC_1536 - RAW | sol      -0.161    -0.207    -0.115  7.455699e-12
+principal (relieve/trazo/mancha, IP recortado [-1,2])                                   SS - RAW | todas      -0.298    -0.324    -0.271 1.302599e-104
+principal (relieve/trazo/mancha, IP recortado [-1,2])                         SS - RAW | relieve (todas)      -0.302    -0.350    -0.255  2.932455e-36
+principal (relieve/trazo/mancha, IP recortado [-1,2])                           SS - RAW | trazo (todas)      -0.269    -0.309    -0.229  7.480700e-40
+principal (relieve/trazo/mancha, IP recortado [-1,2])                          SS - RAW | mancha (todas)      -0.321    -0.373    -0.269  4.123216e-34
+principal (relieve/trazo/mancha, IP recortado [-1,2])                                  SS - RAW | difusa      -0.336    -0.382    -0.290  1.581273e-46
+principal (relieve/trazo/mancha, IP recortado [-1,2])                             SS - RAW | direccional      -0.239    -0.284    -0.193  2.697854e-24
+principal (relieve/trazo/mancha, IP recortado [-1,2])                                     SS - RAW | sol      -0.318    -0.366    -0.271  2.739987e-39
+principal (relieve/trazo/mancha, IP recortado [-1,2])                        ATD - RAW | direccional+sol       0.035     0.002     0.067  3.564593e-02
+principal (relieve/trazo/mancha, IP recortado [-1,2])              ATD - RAW | relieve (direccional+sol)       0.040    -0.017     0.097  1.645809e-01
+principal (relieve/trazo/mancha, IP recortado [-1,2])                ATD - RAW | trazo (direccional+sol)       0.043    -0.005     0.092  8.051109e-02
+principal (relieve/trazo/mancha, IP recortado [-1,2])               ATD - RAW | mancha (direccional+sol)       0.021    -0.042     0.084  5.118823e-01
+principal (relieve/trazo/mancha, IP recortado [-1,2])                            ATD - RAW | direccional       0.085     0.039     0.131  2.753251e-04
+principal (relieve/trazo/mancha, IP recortado [-1,2])                                    ATD - RAW | sol      -0.016    -0.062     0.030  5.052250e-01
+principal (relieve/trazo/mancha, IP recortado [-1,2])                         ATD - SS | direccional+sol       0.313     0.280     0.346  6.514150e-77
+principal (relieve/trazo/mancha, IP recortado [-1,2])               ATD - SS | relieve (direccional+sol)       0.340     0.282     0.398  2.180912e-30
+principal (relieve/trazo/mancha, IP recortado [-1,2])                 ATD - SS | trazo (direccional+sol)       0.289     0.240     0.338  1.199350e-30
+principal (relieve/trazo/mancha, IP recortado [-1,2])                ATD - SS | mancha (direccional+sol)       0.311     0.248     0.375  8.779383e-22
+principal (relieve/trazo/mancha, IP recortado [-1,2])                 ATD - GENREC1536 | direccional+sol       0.188     0.155     0.220  1.173381e-29
+principal (relieve/trazo/mancha, IP recortado [-1,2])       ATD - GENREC1536 | relieve (direccional+sol)       0.223     0.166     0.280  1.556719e-14
+principal (relieve/trazo/mancha, IP recortado [-1,2])         ATD - GENREC1536 | trazo (direccional+sol)       0.179     0.131     0.228  4.009248e-13
+principal (relieve/trazo/mancha, IP recortado [-1,2])        ATD - GENREC1536 | mancha (direccional+sol)       0.160     0.098     0.223  5.330472e-07
+principal (relieve/trazo/mancha, IP recortado [-1,2])           SS - GENREC1536 | difusa+direccional+sol      -0.103    -0.130    -0.076  6.469001e-14
+principal (relieve/trazo/mancha, IP recortado [-1,2]) SS - GENREC1536 | relieve (difusa+direccional+sol)      -0.077    -0.124    -0.029  1.459051e-03
+principal (relieve/trazo/mancha, IP recortado [-1,2])   SS - GENREC1536 | trazo (difusa+direccional+sol)      -0.091    -0.131    -0.051  7.446067e-06
+principal (relieve/trazo/mancha, IP recortado [-1,2])  SS - GENREC1536 | mancha (difusa+direccional+sol)      -0.140    -0.192    -0.089  1.025582e-07
+
+=== sensibilidad sin A08/A09 ===
+N=4145 observaciones, 299 rasgos, 8 objetos
+Varianza objeto=0.0101; rasgo=0.0261; residual=0.0969
+                analisis                                          contraste  estimacion  ic95_inf  ic95_sup             p
+sensibilidad sin A08/A09             H1 relieve - cromaticos | RAW | difusa       0.103     0.018     0.188  1.760489e-02
+sensibilidad sin A08/A09        H1 relieve - cromaticos | RAW | direccional       0.088     0.003     0.173  4.128224e-02
+sensibilidad sin A08/A09                H1 relieve - cromaticos | RAW | sol       0.070    -0.015     0.155  1.046265e-01
+sensibilidad sin A08/A09              H1 relieve - cromaticos | RAW | todas       0.087     0.029     0.146  3.535396e-03
+sensibilidad sin A08/A09                      H2 direccional - difusa | RAW      -0.289    -0.340    -0.238  8.410584e-29
+sensibilidad sin A08/A09                              H2 sol - difusa | RAW      -0.166    -0.217    -0.115  1.800618e-10
+sensibilidad sin A08/A09                             ENM SOMB - RAW | todas       0.322     0.293     0.351 3.573603e-102
+sensibilidad sin A08/A09                   ENM SOMB - RAW | relieve (todas)       0.371     0.321     0.420  4.056320e-49
+sensibilidad sin A08/A09                     ENM SOMB - RAW | trazo (todas)       0.342     0.296     0.387  7.936834e-50
+sensibilidad sin A08/A09                    ENM SOMB - RAW | mancha (todas)       0.253     0.196     0.311  6.048289e-18
+sensibilidad sin A08/A09                            ENM SOMB - RAW | difusa       0.468     0.418     0.519  1.106745e-72
+sensibilidad sin A08/A09                       ENM SOMB - RAW | direccional       0.191     0.140     0.242  1.831007e-13
+sensibilidad sin A08/A09                               ENM SOMB - RAW | sol       0.306     0.255     0.357  4.928314e-32
+sensibilidad sin A08/A09                      H4 GEN_REC_1536 - RAW | todas      -0.207    -0.236    -0.177  3.148723e-43
+sensibilidad sin A08/A09            H4 GEN_REC_1536 - RAW | relieve (todas)      -0.231    -0.281    -0.182  3.687341e-20
+sensibilidad sin A08/A09              H4 GEN_REC_1536 - RAW | trazo (todas)      -0.187    -0.233    -0.142  3.879193e-16
+sensibilidad sin A08/A09             H4 GEN_REC_1536 - RAW | mancha (todas)      -0.201    -0.259    -0.144  6.810297e-12
+sensibilidad sin A08/A09                     H4 GEN_REC_1536 - RAW | difusa      -0.294    -0.345    -0.243  1.307756e-29
+sensibilidad sin A08/A09                H4 GEN_REC_1536 - RAW | direccional      -0.135    -0.186    -0.084  1.990014e-07
+sensibilidad sin A08/A09                        H4 GEN_REC_1536 - RAW | sol      -0.192    -0.243    -0.141  1.639556e-13
+sensibilidad sin A08/A09                                   SS - RAW | todas      -0.287    -0.317    -0.257  2.710270e-79
+sensibilidad sin A08/A09                         SS - RAW | relieve (todas)      -0.307    -0.357    -0.257  3.360703e-33
+sensibilidad sin A08/A09                           SS - RAW | trazo (todas)      -0.248    -0.294    -0.202  1.916737e-26
+sensibilidad sin A08/A09                          SS - RAW | mancha (todas)      -0.306    -0.364    -0.247  9.822453e-25
+sensibilidad sin A08/A09                                  SS - RAW | difusa      -0.304    -0.355    -0.253  1.451967e-31
+sensibilidad sin A08/A09                             SS - RAW | direccional      -0.241    -0.292    -0.190  1.653922e-20
+sensibilidad sin A08/A09                                     SS - RAW | sol      -0.316    -0.369    -0.263  2.066151e-31
+sensibilidad sin A08/A09                        ATD - RAW | direccional+sol       0.042     0.006     0.078  2.126278e-02
+sensibilidad sin A08/A09              ATD - RAW | relieve (direccional+sol)       0.031    -0.029     0.092  3.103676e-01
+sensibilidad sin A08/A09                ATD - RAW | trazo (direccional+sol)       0.059     0.004     0.114  3.656898e-02
+sensibilidad sin A08/A09               ATD - RAW | mancha (direccional+sol)       0.037    -0.034     0.107  3.068261e-01
+sensibilidad sin A08/A09                            ATD - RAW | direccional       0.096     0.045     0.147  2.260579e-04
+sensibilidad sin A08/A09                                    ATD - RAW | sol      -0.011    -0.062     0.040  6.667420e-01
+sensibilidad sin A08/A09                         ATD - SS | direccional+sol       0.321     0.284     0.357  1.621621e-65
+sensibilidad sin A08/A09               ATD - SS | relieve (direccional+sol)       0.343     0.282     0.405  1.261484e-27
+sensibilidad sin A08/A09                 ATD - SS | trazo (direccional+sol)       0.299     0.242     0.355  2.701393e-25
+sensibilidad sin A08/A09                ATD - SS | mancha (direccional+sol)       0.320     0.248     0.392  2.748777e-18
+sensibilidad sin A08/A09                 ATD - GENREC1536 | direccional+sol       0.206     0.170     0.242  4.286543e-29
+sensibilidad sin A08/A09       ATD - GENREC1536 | relieve (direccional+sol)       0.223     0.163     0.284  4.282200e-13
+sensibilidad sin A08/A09         ATD - GENREC1536 | trazo (direccional+sol)       0.204     0.148     0.259  5.066963e-13
+sensibilidad sin A08/A09        ATD - GENREC1536 | mancha (direccional+sol)       0.190     0.120     0.260  1.254922e-07
+sensibilidad sin A08/A09           SS - GENREC1536 | difusa+direccional+sol      -0.080    -0.110    -0.050  1.427271e-07
+sensibilidad sin A08/A09 SS - GENREC1536 | relieve (difusa+direccional+sol)      -0.075    -0.125    -0.025  3.224124e-03
+sensibilidad sin A08/A09   SS - GENREC1536 | trazo (difusa+direccional+sol)      -0.061    -0.106    -0.015  9.160997e-03
+sensibilidad sin A08/A09  SS - GENREC1536 | mancha (difusa+direccional+sol)      -0.104    -0.162    -0.046  4.685404e-04
+
+=== sensibilidad sin recorte ===
+N=4901 observaciones, 353 rasgos, 10 objetos
+Varianza objeto=0.0090; rasgo=0.0448; residual=0.1924
+                analisis                                          contraste  estimacion  ic95_inf  ic95_sup            p
+sensibilidad sin recorte             H1 relieve - cromaticos | RAW | difusa       0.107    -0.004     0.219 5.841703e-02
+sensibilidad sin recorte        H1 relieve - cromaticos | RAW | direccional       0.044    -0.068     0.155 4.426591e-01
+sensibilidad sin recorte                H1 relieve - cromaticos | RAW | sol       0.040    -0.071     0.151 4.795572e-01
+sensibilidad sin recorte              H1 relieve - cromaticos | RAW | todas       0.064    -0.012     0.139 9.892099e-02
+sensibilidad sin recorte                      H2 direccional - difusa | RAW      -0.282    -0.348    -0.216 6.352000e-17
+sensibilidad sin recorte                              H2 sol - difusa | RAW      -0.163    -0.229    -0.096 1.481658e-06
+sensibilidad sin recorte                             ENM SOMB - RAW | todas       0.364     0.326     0.402 7.122389e-78
+sensibilidad sin recorte                   ENM SOMB - RAW | relieve (todas)       0.463     0.396     0.530 7.556960e-42
+sensibilidad sin recorte                     ENM SOMB - RAW | trazo (todas)       0.355     0.298     0.412 2.205584e-34
+sensibilidad sin recorte                    ENM SOMB - RAW | mancha (todas)       0.274     0.201     0.348 2.729129e-13
+sensibilidad sin recorte                            ENM SOMB - RAW | difusa       0.526     0.460     0.593 8.590897e-55
+sensibilidad sin recorte                       ENM SOMB - RAW | direccional       0.223     0.157     0.290 3.690914e-11
+sensibilidad sin recorte                               ENM SOMB - RAW | sol       0.343     0.277     0.409 3.302374e-24
+sensibilidad sin recorte                      H4 GEN_REC_1536 - RAW | todas      -0.192    -0.230    -0.153 8.164449e-23
+sensibilidad sin recorte            H4 GEN_REC_1536 - RAW | relieve (todas)      -0.216    -0.283    -0.149 2.409586e-10
+sensibilidad sin recorte              H4 GEN_REC_1536 - RAW | trazo (todas)      -0.178    -0.235    -0.121 8.903731e-10
+sensibilidad sin recorte             H4 GEN_REC_1536 - RAW | mancha (todas)      -0.181    -0.254    -0.107 1.485744e-06
+sensibilidad sin recorte                     H4 GEN_REC_1536 - RAW | difusa      -0.278    -0.344    -0.212 1.788452e-16
+sensibilidad sin recorte                H4 GEN_REC_1536 - RAW | direccional      -0.140    -0.207    -0.074 3.199573e-05
+sensibilidad sin recorte                        H4 GEN_REC_1536 - RAW | sol      -0.157    -0.223    -0.090 3.552594e-06
+sensibilidad sin recorte                                   SS - RAW | todas      -0.295    -0.334    -0.256 1.563667e-50
+sensibilidad sin recorte                         SS - RAW | relieve (todas)      -0.295    -0.363    -0.227 1.643044e-17
+sensibilidad sin recorte                           SS - RAW | trazo (todas)      -0.269    -0.327    -0.212 4.889322e-20
+sensibilidad sin recorte                          SS - RAW | mancha (todas)      -0.321    -0.395    -0.246 2.912683e-17
+sensibilidad sin recorte                                  SS - RAW | difusa      -0.335    -0.401    -0.268 3.769027e-23
+sensibilidad sin recorte                             SS - RAW | direccional      -0.235    -0.302    -0.169 3.075079e-12
+sensibilidad sin recorte                                     SS - RAW | sol      -0.315    -0.383    -0.246 2.256182e-19
+sensibilidad sin recorte                        ATD - RAW | direccional+sol       0.034    -0.013     0.080 1.591966e-01
+sensibilidad sin recorte              ATD - RAW | relieve (direccional+sol)       0.037    -0.045     0.119 3.804179e-01
+sensibilidad sin recorte                ATD - RAW | trazo (direccional+sol)       0.043    -0.027     0.113 2.247600e-01
+sensibilidad sin recorte               ATD - RAW | mancha (direccional+sol)       0.021    -0.069     0.111 6.486825e-01
+sensibilidad sin recorte                            ATD - RAW | direccional       0.083     0.017     0.149 1.386992e-02
+sensibilidad sin recorte                                    ATD - RAW | sol      -0.016    -0.082     0.050 6.385586e-01
+sensibilidad sin recorte                         ATD - SS | direccional+sol       0.309     0.261     0.356 5.776127e-37
+sensibilidad sin recorte               ATD - SS | relieve (direccional+sol)       0.327     0.243     0.410 1.970272e-14
+sensibilidad sin recorte                 ATD - SS | trazo (direccional+sol)       0.288     0.218     0.359 1.455318e-15
+sensibilidad sin recorte                ATD - SS | mancha (direccional+sol)       0.311     0.219     0.402 2.899616e-11
+sensibilidad sin recorte                 ATD - GENREC1536 | direccional+sol       0.182     0.135     0.229 2.410135e-14
+sensibilidad sin recorte       ATD - GENREC1536 | relieve (direccional+sol)       0.207     0.125     0.289 7.653130e-07
+sensibilidad sin recorte         ATD - GENREC1536 | trazo (direccional+sol)       0.179     0.110     0.249 4.668019e-07
+sensibilidad sin recorte        ATD - GENREC1536 | mancha (direccional+sol)       0.160     0.070     0.250 4.963365e-04
+sensibilidad sin recorte           SS - GENREC1536 | difusa+direccional+sol      -0.103    -0.142    -0.065 1.668335e-07
+sensibilidad sin recorte SS - GENREC1536 | relieve (difusa+direccional+sol)      -0.079    -0.146    -0.011 2.315808e-02
+sensibilidad sin recorte   SS - GENREC1536 | trazo (difusa+direccional+sol)      -0.091    -0.149    -0.034 1.925425e-03
+sensibilidad sin recorte  SS - GENREC1536 | mancha (difusa+direccional+sol)      -0.140    -0.214    -0.066 2.254810e-04
+
+=== detalle (correlación de banda fina) ===
+N=1362 observaciones, 98 rasgos, 10 objetos
+Varianza objeto=0.0328; rasgo=0.0025; residual=0.0314
+                           analisis                                          contraste  estimacion  ic95_inf  ic95_sup             p
+detalle (correlación de banda fina)                      H2 direccional - difusa | RAW      -0.064    -0.114    -0.015  1.119590e-02
+detalle (correlación de banda fina)                              H2 sol - difusa | RAW      -0.030    -0.080     0.020  2.364848e-01
+detalle (correlación de banda fina)                             ENM SOMB - RAW | todas       0.290     0.262     0.319  7.235585e-88
+detalle (correlación de banda fina)                   ENM SOMB - RAW | detalle (todas)       0.290     0.262     0.319  7.235585e-88
+detalle (correlación de banda fina)                            ENM SOMB - RAW | difusa       0.298     0.248     0.347  6.010157e-32
+detalle (correlación de banda fina)                       ENM SOMB - RAW | direccional       0.282     0.233     0.332  7.020552e-29
+detalle (correlación de banda fina)                               ENM SOMB - RAW | sol       0.291     0.242     0.341  1.282539e-30
+detalle (correlación de banda fina)                      H4 GEN_REC_1536 - RAW | todas      -0.401    -0.430    -0.373 6.620277e-166
+detalle (correlación de banda fina)            H4 GEN_REC_1536 - RAW | detalle (todas)      -0.401    -0.430    -0.373 6.620277e-166
+detalle (correlación de banda fina)                     H4 GEN_REC_1536 - RAW | difusa      -0.434    -0.484    -0.385  5.446848e-66
+detalle (correlación de banda fina)                H4 GEN_REC_1536 - RAW | direccional      -0.370    -0.419    -0.320  2.925909e-48
+detalle (correlación de banda fina)                        H4 GEN_REC_1536 - RAW | sol      -0.400    -0.449    -0.350  3.514630e-56
+detalle (correlación de banda fina)                                   SS - RAW | todas      -0.333    -0.362    -0.304 1.439528e-112
+detalle (correlación de banda fina)                         SS - RAW | detalle (todas)      -0.333    -0.362    -0.304 1.439528e-112
+detalle (correlación de banda fina)                                  SS - RAW | difusa      -0.265    -0.314    -0.215  1.477577e-25
+detalle (correlación de banda fina)                             SS - RAW | direccional      -0.406    -0.455    -0.356  9.439948e-58
+detalle (correlación de banda fina)                                     SS - RAW | sol      -0.329    -0.380    -0.277  2.089511e-36
+detalle (correlación de banda fina)                        ATD - RAW | direccional+sol      -0.016    -0.051     0.019  3.747916e-01
+detalle (correlación de banda fina)              ATD - RAW | detalle (direccional+sol)      -0.016    -0.051     0.019  3.747916e-01
+detalle (correlación de banda fina)                            ATD - RAW | direccional      -0.016    -0.065     0.034  5.310710e-01
+detalle (correlación de banda fina)                                    ATD - RAW | sol      -0.016    -0.066     0.034  5.294863e-01
+detalle (correlación de banda fina)                         ATD - SS | direccional+sol       0.351     0.316     0.387  3.322652e-83
+detalle (correlación de banda fina)               ATD - SS | detalle (direccional+sol)       0.351     0.316     0.387  3.322652e-83
+detalle (correlación de banda fina)                 ATD - GENREC1536 | direccional+sol       0.369     0.334     0.404  2.682782e-94
+detalle (correlación de banda fina)       ATD - GENREC1536 | detalle (direccional+sol)       0.369     0.334     0.404  2.682782e-94
+detalle (correlación de banda fina)           SS - GENREC1536 | difusa+direccional+sol       0.068     0.039     0.097  3.670351e-06
+detalle (correlación de banda fina) SS - GENREC1536 | detalle (difusa+direccional+sol)       0.068     0.039     0.097  3.670351e-06

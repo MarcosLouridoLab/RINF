@@ -1,0 +1,163 @@
+analisis,contraste,estimacion,ic95_inf,ic95_sup,p
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H1 relieve - cromaticos | RAW | difusa,0.108,0.03,0.186,0.006395369580140381
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H1 relieve - cromaticos | RAW | direccional,0.058,-0.02,0.135,0.1468904767961997
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H1 relieve - cromaticos | RAW | sol,0.053,-0.025,0.131,0.18002568818486508
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H1 relieve - cromaticos | RAW | todas,0.073,0.02,0.126,0.007296182444894306
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H2 direccional - difusa | RAW,-0.278,-0.324,-0.232,2.2508754999795706e-32
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H2 sol - difusa | RAW,-0.158,-0.204,-0.112,1.4196634651566086e-11
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | todas,0.332,0.306,0.359,4.633517717548756e-133
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | relieve (todas),0.369,0.322,0.415,1.9019269985303417e-54
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | trazo (todas),0.355,0.315,0.395,2.8251562921641096e-69
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | mancha (todas),0.274,0.222,0.325,9.758367024967438e-26
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | difusa,0.492,0.446,0.538,6.885919824426563e-98
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | direccional,0.198,0.152,0.244,3.1624321987798994e-17
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ENM SOMB - RAW | sol,0.307,0.261,0.353,4.346606629119623e-39
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | todas,-0.195,-0.221,-0.168,5.800873775944717e-47
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | relieve (todas),-0.226,-0.272,-0.179,1.6968070337870496e-21
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | trazo (todas),-0.178,-0.218,-0.138,1.1217891722224909e-18
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | mancha (todas),-0.181,-0.232,-0.13,4.226345669694417e-12
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | difusa,-0.279,-0.325,-0.233,1.1208469982707671e-32
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | direccional,-0.145,-0.191,-0.099,6.630067749763337e-10
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",H4 GEN_REC_1536 - RAW | sol,-0.161,-0.207,-0.115,7.45569911944432e-12
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | todas,-0.298,-0.324,-0.271,1.3025988362462704e-104
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | relieve (todas),-0.302,-0.35,-0.255,2.932455001943609e-36
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | trazo (todas),-0.269,-0.309,-0.229,7.480700383152862e-40
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | mancha (todas),-0.321,-0.373,-0.269,4.123216144530928e-34
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | difusa,-0.336,-0.382,-0.29,1.581273398669538e-46
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | direccional,-0.239,-0.284,-0.193,2.697853716463827e-24
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - RAW | sol,-0.318,-0.366,-0.271,2.7399874467401774e-39
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - RAW | direccional+sol,0.035,0.002,0.067,0.03564593236904393
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - RAW | relieve (direccional+sol),0.04,-0.017,0.097,0.16458094519217648
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - RAW | trazo (direccional+sol),0.043,-0.005,0.092,0.08051108653907418
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - RAW | mancha (direccional+sol),0.021,-0.042,0.084,0.5118822597480652
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - RAW | direccional,0.085,0.039,0.131,0.00027532506660503376
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - RAW | sol,-0.016,-0.062,0.03,0.5052249758588513
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - SS | direccional+sol,0.313,0.28,0.346,6.514150126453925e-77
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - SS | relieve (direccional+sol),0.34,0.282,0.398,2.1809122333397572e-30
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - SS | trazo (direccional+sol),0.289,0.24,0.338,1.199350438260998e-30
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - SS | mancha (direccional+sol),0.311,0.248,0.375,8.77938271761574e-22
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - GENREC1536 | direccional+sol,0.188,0.155,0.22,1.1733810472125687e-29
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - GENREC1536 | relieve (direccional+sol),0.223,0.166,0.28,1.5567190275738508e-14
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - GENREC1536 | trazo (direccional+sol),0.179,0.131,0.228,4.009247618673908e-13
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",ATD - GENREC1536 | mancha (direccional+sol),0.16,0.098,0.223,5.330472023438927e-07
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - GENREC1536 | difusa+direccional+sol,-0.103,-0.13,-0.076,6.469001444633548e-14
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - GENREC1536 | relieve (difusa+direccional+sol),-0.077,-0.124,-0.029,0.0014590512926317138
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - GENREC1536 | trazo (difusa+direccional+sol),-0.091,-0.131,-0.051,7.446067410571057e-06
+"principal (relieve/trazo/mancha, IP recortado [-1,2])",SS - GENREC1536 | mancha (difusa+direccional+sol),-0.14,-0.192,-0.089,1.0255820250726944e-07
+sensibilidad sin A08/A09,H1 relieve - cromaticos | RAW | difusa,0.103,0.018,0.188,0.01760489260830267
+sensibilidad sin A08/A09,H1 relieve - cromaticos | RAW | direccional,0.088,0.003,0.173,0.04128224401174733
+sensibilidad sin A08/A09,H1 relieve - cromaticos | RAW | sol,0.07,-0.015,0.155,0.1046265278753215
+sensibilidad sin A08/A09,H1 relieve - cromaticos | RAW | todas,0.087,0.029,0.146,0.0035353956051838767
+sensibilidad sin A08/A09,H2 direccional - difusa | RAW,-0.289,-0.34,-0.238,8.410583968908258e-29
+sensibilidad sin A08/A09,H2 sol - difusa | RAW,-0.166,-0.217,-0.115,1.8006178787181295e-10
+sensibilidad sin A08/A09,ENM SOMB - RAW | todas,0.322,0.293,0.351,3.573603483942551e-102
+sensibilidad sin A08/A09,ENM SOMB - RAW | relieve (todas),0.371,0.321,0.42,4.0563196489023264e-49
+sensibilidad sin A08/A09,ENM SOMB - RAW | trazo (todas),0.342,0.296,0.387,7.936834308767979e-50
+sensibilidad sin A08/A09,ENM SOMB - RAW | mancha (todas),0.253,0.196,0.311,6.0482891178631474e-18
+sensibilidad sin A08/A09,ENM SOMB - RAW | difusa,0.468,0.418,0.519,1.1067446124814421e-72
+sensibilidad sin A08/A09,ENM SOMB - RAW | direccional,0.191,0.14,0.242,1.8310067136304415e-13
+sensibilidad sin A08/A09,ENM SOMB - RAW | sol,0.306,0.255,0.357,4.9283136812924573e-32
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | todas,-0.207,-0.236,-0.177,3.1487232126920565e-43
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | relieve (todas),-0.231,-0.281,-0.182,3.6873413009803286e-20
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | trazo (todas),-0.187,-0.233,-0.142,3.879193408553636e-16
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | mancha (todas),-0.201,-0.259,-0.144,6.810296959701612e-12
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | difusa,-0.294,-0.345,-0.243,1.3077556365671476e-29
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | direccional,-0.135,-0.186,-0.084,1.9900138293160308e-07
+sensibilidad sin A08/A09,H4 GEN_REC_1536 - RAW | sol,-0.192,-0.243,-0.141,1.6395561453232176e-13
+sensibilidad sin A08/A09,SS - RAW | todas,-0.287,-0.317,-0.257,2.710270259097266e-79
+sensibilidad sin A08/A09,SS - RAW | relieve (todas),-0.307,-0.357,-0.257,3.3607029627904033e-33
+sensibilidad sin A08/A09,SS - RAW | trazo (todas),-0.248,-0.294,-0.202,1.9167373763137637e-26
+sensibilidad sin A08/A09,SS - RAW | mancha (todas),-0.306,-0.364,-0.247,9.822453127495953e-25
+sensibilidad sin A08/A09,SS - RAW | difusa,-0.304,-0.355,-0.253,1.45196691390549e-31
+sensibilidad sin A08/A09,SS - RAW | direccional,-0.241,-0.292,-0.19,1.653922080192944e-20
+sensibilidad sin A08/A09,SS - RAW | sol,-0.316,-0.369,-0.263,2.0661506246177157e-31
+sensibilidad sin A08/A09,ATD - RAW | direccional+sol,0.042,0.006,0.078,0.021262780904684486
+sensibilidad sin A08/A09,ATD - RAW | relieve (direccional+sol),0.031,-0.029,0.092,0.3103675772988018
+sensibilidad sin A08/A09,ATD - RAW | trazo (direccional+sol),0.059,0.004,0.114,0.03656897867208907
+sensibilidad sin A08/A09,ATD - RAW | mancha (direccional+sol),0.037,-0.034,0.107,0.30682613667525216
+sensibilidad sin A08/A09,ATD - RAW | direccional,0.096,0.045,0.147,0.00022605793775077045
+sensibilidad sin A08/A09,ATD - RAW | sol,-0.011,-0.062,0.04,0.6667420053002424
+sensibilidad sin A08/A09,ATD - SS | direccional+sol,0.321,0.284,0.357,1.6216214811679324e-65
+sensibilidad sin A08/A09,ATD - SS | relieve (direccional+sol),0.343,0.282,0.405,1.2614840876674657e-27
+sensibilidad sin A08/A09,ATD - SS | trazo (direccional+sol),0.299,0.242,0.355,2.701392976177517e-25
+sensibilidad sin A08/A09,ATD - SS | mancha (direccional+sol),0.32,0.248,0.392,2.7487774386662535e-18
+sensibilidad sin A08/A09,ATD - GENREC1536 | direccional+sol,0.206,0.17,0.242,4.2865433063751295e-29
+sensibilidad sin A08/A09,ATD - GENREC1536 | relieve (direccional+sol),0.223,0.163,0.284,4.282199530309797e-13
+sensibilidad sin A08/A09,ATD - GENREC1536 | trazo (direccional+sol),0.204,0.148,0.259,5.066963389145345e-13
+sensibilidad sin A08/A09,ATD - GENREC1536 | mancha (direccional+sol),0.19,0.12,0.26,1.254922499177355e-07
+sensibilidad sin A08/A09,SS - GENREC1536 | difusa+direccional+sol,-0.08,-0.11,-0.05,1.4272708564884764e-07
+sensibilidad sin A08/A09,SS - GENREC1536 | relieve (difusa+direccional+sol),-0.075,-0.125,-0.025,0.0032241237984707125
+sensibilidad sin A08/A09,SS - GENREC1536 | trazo (difusa+direccional+sol),-0.061,-0.106,-0.015,0.00916099746398522
+sensibilidad sin A08/A09,SS - GENREC1536 | mancha (difusa+direccional+sol),-0.104,-0.162,-0.046,0.00046854040560567723
+sensibilidad sin recorte,H1 relieve - cromaticos | RAW | difusa,0.107,-0.004,0.219,0.05841703310413352
+sensibilidad sin recorte,H1 relieve - cromaticos | RAW | direccional,0.044,-0.068,0.155,0.44265909028450756
+sensibilidad sin recorte,H1 relieve - cromaticos | RAW | sol,0.04,-0.071,0.151,0.4795572205108559
+sensibilidad sin recorte,H1 relieve - cromaticos | RAW | todas,0.064,-0.012,0.139,0.0989209877788801
+sensibilidad sin recorte,H2 direccional - difusa | RAW,-0.282,-0.348,-0.216,6.351999556585475e-17
+sensibilidad sin recorte,H2 sol - difusa | RAW,-0.163,-0.229,-0.096,1.4816579571632542e-06
+sensibilidad sin recorte,ENM SOMB - RAW | todas,0.364,0.326,0.402,7.122389238859205e-78
+sensibilidad sin recorte,ENM SOMB - RAW | relieve (todas),0.463,0.396,0.53,7.556959838214078e-42
+sensibilidad sin recorte,ENM SOMB - RAW | trazo (todas),0.355,0.298,0.412,2.2055838270125982e-34
+sensibilidad sin recorte,ENM SOMB - RAW | mancha (todas),0.274,0.201,0.348,2.7291289771338496e-13
+sensibilidad sin recorte,ENM SOMB - RAW | difusa,0.526,0.46,0.593,8.590896593995615e-55
+sensibilidad sin recorte,ENM SOMB - RAW | direccional,0.223,0.157,0.29,3.690914276583359e-11
+sensibilidad sin recorte,ENM SOMB - RAW | sol,0.343,0.277,0.409,3.3023740198043457e-24
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | todas,-0.192,-0.23,-0.153,8.164449245387002e-23
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | relieve (todas),-0.216,-0.283,-0.149,2.409585533889494e-10
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | trazo (todas),-0.178,-0.235,-0.121,8.903730645059398e-10
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | mancha (todas),-0.181,-0.254,-0.107,1.485744172332661e-06
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | difusa,-0.278,-0.344,-0.212,1.7884524767141147e-16
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | direccional,-0.14,-0.207,-0.074,3.199573200239515e-05
+sensibilidad sin recorte,H4 GEN_REC_1536 - RAW | sol,-0.157,-0.223,-0.09,3.5525936448638926e-06
+sensibilidad sin recorte,SS - RAW | todas,-0.295,-0.334,-0.256,1.5636669612561542e-50
+sensibilidad sin recorte,SS - RAW | relieve (todas),-0.295,-0.363,-0.227,1.6430439212526024e-17
+sensibilidad sin recorte,SS - RAW | trazo (todas),-0.269,-0.327,-0.212,4.8893224527251336e-20
+sensibilidad sin recorte,SS - RAW | mancha (todas),-0.321,-0.395,-0.246,2.9126831812853114e-17
+sensibilidad sin recorte,SS - RAW | difusa,-0.335,-0.401,-0.268,3.769027009670512e-23
+sensibilidad sin recorte,SS - RAW | direccional,-0.235,-0.302,-0.169,3.075078875924756e-12
+sensibilidad sin recorte,SS - RAW | sol,-0.315,-0.383,-0.246,2.256182102394423e-19
+sensibilidad sin recorte,ATD - RAW | direccional+sol,0.034,-0.013,0.08,0.1591965985789272
+sensibilidad sin recorte,ATD - RAW | relieve (direccional+sol),0.037,-0.045,0.119,0.38041794820336594
+sensibilidad sin recorte,ATD - RAW | trazo (direccional+sol),0.043,-0.027,0.113,0.22475996375046037
+sensibilidad sin recorte,ATD - RAW | mancha (direccional+sol),0.021,-0.069,0.111,0.6486824668199749
+sensibilidad sin recorte,ATD - RAW | direccional,0.083,0.017,0.149,0.013869918599164114
+sensibilidad sin recorte,ATD - RAW | sol,-0.016,-0.082,0.05,0.6385586277414624
+sensibilidad sin recorte,ATD - SS | direccional+sol,0.309,0.261,0.356,5.776126926861348e-37
+sensibilidad sin recorte,ATD - SS | relieve (direccional+sol),0.327,0.243,0.41,1.9702717673416874e-14
+sensibilidad sin recorte,ATD - SS | trazo (direccional+sol),0.288,0.218,0.359,1.455318464783244e-15
+sensibilidad sin recorte,ATD - SS | mancha (direccional+sol),0.311,0.219,0.402,2.8996162094076842e-11
+sensibilidad sin recorte,ATD - GENREC1536 | direccional+sol,0.182,0.135,0.229,2.410134673473273e-14
+sensibilidad sin recorte,ATD - GENREC1536 | relieve (direccional+sol),0.207,0.125,0.289,7.653129650475115e-07
+sensibilidad sin recorte,ATD - GENREC1536 | trazo (direccional+sol),0.179,0.11,0.249,4.66801935594086e-07
+sensibilidad sin recorte,ATD - GENREC1536 | mancha (direccional+sol),0.16,0.07,0.25,0.0004963365319796986
+sensibilidad sin recorte,SS - GENREC1536 | difusa+direccional+sol,-0.103,-0.142,-0.065,1.6683350721860362e-07
+sensibilidad sin recorte,SS - GENREC1536 | relieve (difusa+direccional+sol),-0.079,-0.146,-0.011,0.02315807697303136
+sensibilidad sin recorte,SS - GENREC1536 | trazo (difusa+direccional+sol),-0.091,-0.149,-0.034,0.0019254250485315713
+sensibilidad sin recorte,SS - GENREC1536 | mancha (difusa+direccional+sol),-0.14,-0.214,-0.066,0.0002254810316144068
+detalle (correlación de banda fina),H2 direccional - difusa | RAW,-0.064,-0.114,-0.015,0.011195903589310751
+detalle (correlación de banda fina),H2 sol - difusa | RAW,-0.03,-0.08,0.02,0.23648482520117986
+detalle (correlación de banda fina),ENM SOMB - RAW | todas,0.29,0.262,0.319,7.235584856862076e-88
+detalle (correlación de banda fina),ENM SOMB - RAW | detalle (todas),0.29,0.262,0.319,7.235584856862076e-88
+detalle (correlación de banda fina),ENM SOMB - RAW | difusa,0.298,0.248,0.347,6.010157259541441e-32
+detalle (correlación de banda fina),ENM SOMB - RAW | direccional,0.282,0.233,0.332,7.020552141083119e-29
+detalle (correlación de banda fina),ENM SOMB - RAW | sol,0.291,0.242,0.341,1.2825387688576e-30
+detalle (correlación de banda fina),H4 GEN_REC_1536 - RAW | todas,-0.401,-0.43,-0.373,6.620277118585224e-166
+detalle (correlación de banda fina),H4 GEN_REC_1536 - RAW | detalle (todas),-0.401,-0.43,-0.373,6.620277118585224e-166
+detalle (correlación de banda fina),H4 GEN_REC_1536 - RAW | difusa,-0.434,-0.484,-0.385,5.446847966724353e-66
+detalle (correlación de banda fina),H4 GEN_REC_1536 - RAW | direccional,-0.37,-0.419,-0.32,2.9259092171743924e-48
+detalle (correlación de banda fina),H4 GEN_REC_1536 - RAW | sol,-0.4,-0.449,-0.35,3.5146296004707206e-56
+detalle (correlación de banda fina),SS - RAW | todas,-0.333,-0.362,-0.304,1.4395281886145198e-112
+detalle (correlación de banda fina),SS - RAW | detalle (todas),-0.333,-0.362,-0.304,1.4395281886145198e-112
+detalle (correlación de banda fina),SS - RAW | difusa,-0.265,-0.314,-0.215,1.477576669551282e-25
+detalle (correlación de banda fina),SS - RAW | direccional,-0.406,-0.455,-0.356,9.439948488597361e-58
+detalle (correlación de banda fina),SS - RAW | sol,-0.329,-0.38,-0.277,2.0895105689170587e-36
+detalle (correlación de banda fina),ATD - RAW | direccional+sol,-0.016,-0.051,0.019,0.37479160942517653
+detalle (correlación de banda fina),ATD - RAW | detalle (direccional+sol),-0.016,-0.051,0.019,0.37479160942517653
+detalle (correlación de banda fina),ATD - RAW | direccional,-0.016,-0.065,0.034,0.53107102720735
+detalle (correlación de banda fina),ATD - RAW | sol,-0.016,-0.066,0.034,0.529486326265622
+detalle (correlación de banda fina),ATD - SS | direccional+sol,0.351,0.316,0.387,3.3226523348837386e-83
+detalle (correlación de banda fina),ATD - SS | detalle (direccional+sol),0.351,0.316,0.387,3.3226523348837386e-83
+detalle (correlación de banda fina),ATD - GENREC1536 | direccional+sol,0.369,0.334,0.404,2.6827816443275237e-94
+detalle (correlación de banda fina),ATD - GENREC1536 | detalle (direccional+sol),0.369,0.334,0.404,2.6827816443275237e-94
+detalle (correlación de banda fina),SS - GENREC1536 | difusa+direccional+sol,0.068,0.039,0.097,3.6703506840328398e-06
+detalle (correlación de banda fina),SS - GENREC1536 | detalle (difusa+direccional+sol),0.068,0.039,0.097,3.6703506840328398e-06
